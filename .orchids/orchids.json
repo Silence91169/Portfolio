@@ -1,0 +1,7 @@
+{
+  "projectId": "a2c44e34-6e3d-4175-8bff-d2a1b6da563e",
+  "createdAt": 1736612055000,
+  "startupCommands": [
+    "npm install; npm run dev"
+  ]
+}
