@@ -56,7 +56,7 @@ const Hero = () => {
               className="text-center text-[40px] md:text-5xl lg:text-6xl"
             />
             <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
-              Hi! I&apos;m Shitanshu Kumar Singh, a 1st year B.Tech CS student at Newton School of Technology specializing in Competitive Programming and Real-world Development.
+              Hi! I&apos;m Shitanshu Kumar Singh, a 2nd year B.Tech CS student at Newton School of Technology specializing in Competitive Programming and Real-world Development.
             </p>
 
           <a href="https://www.linkedin.com/in/shitanshu-singh-%F0%9F%87%AE%F0%9F%87%B3-061272323/">
