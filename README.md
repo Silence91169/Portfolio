@@ -1,75 +1,61 @@
-🚀 Personal Portfolio Website
+# Shitanshu Kumar Singh — Engineering Portfolio
 
-This is my personal portfolio website, built using Next.js 14, TypeScript, and Tailwind CSS.
-It showcases my work, skills, and experience as a developer.
+A recruiter-facing Next.js portfolio for verified work across quantitative finance, machine learning, full-stack products, and networked systems.
 
-🔗 Live Website: https://portfolio91169.vercel.app/
+[Live portfolio](https://portfolio91169.vercel.app/) · [GitHub profile](https://github.com/Silence91169) · [LinkedIn](https://www.linkedin.com/in/shitanshu-singh-061272323/)
 
-⚠️ Usage & Access Restriction
+## Evidence policy
 
-This repository is NOT open source.
+The featured projects link directly to their repositories and active hardening reviews. Test counts, security results, deployment status, and model metrics are shown only when they have been reproduced. Group projects are labeled, and historical or environment-dependent results remain qualified.
 
-❌ You are NOT allowed to:
+The six featured projects are:
 
-Clone this repository
+1. [TradeLab](https://github.com/Silence91169/TradeLab) — original Quant/SWE project
+2. [Order Book Imbalance Study](https://github.com/Silence91169/order-book-imbalance-study) — original Quant research
+3. [Pneumonia Screening](https://github.com/Silence91169/pneumonia-screening-ml-dl) — group ML research
+4. [MediVault](https://github.com/Silence91169/MediVault) — group full-stack project
+5. [Private Network Service](https://github.com/Silence91169/CN_Private-Service_Project) — group systems project
+6. [GeoVal](https://github.com/Silence91169/GeoVal) — group ML product
 
-Copy the design or code
+## Architecture
 
-Reuse components or layouts
+- `app/` contains the App Router pages, metadata, theme provider, and global error boundary.
+- `components/` contains the portfolio sections and reusable animated UI.
+- `data/index.ts` is the single source for navigation, project evidence, and public profile links.
+- `tests/` protects the featured repository links, attribution labels, and evidence fields from drifting.
 
-Deploy this project as your own
+The site is statically rendered by Next.js and deployed through Vercel. It does not require secrets or a backend service.
 
-Use this project for learning, commercial, or personal purposes
+## Local setup
 
-✅ You MAY:
+Requirements: Node.js 24 and npm.
 
-View the live website for reference
+```bash
+npm ci
+npm test
+npm run lint
+npm run build
+npm run dev
+```
 
-Explore the repository for read-only inspiration
+Open `http://localhost:3000`. The production build and tests do not require environment variables.
 
-Any unauthorized use, reproduction, or redistribution of this project is strictly prohibited.
+## Verification
 
-🛠️ Tech Stack (For Reference Only)
+The pull-request workflow runs the following from the lockfile on Node.js 24:
 
-Next.js 14
+```bash
+npm ci
+npm test
+npm run lint
+npm run build
+npm audit --omit=dev --audit-level=high
+```
 
-React 18
+## Deployment status
 
-TypeScript
+`https://portfolio91169.vercel.app/` returned HTTP 200 on 13 December 2026. Deployment metadata is a status signal, not a substitute for the build and content checks above.
 
-Tailwind CSS
+## License
 
-Framer Motion
-
-React Three Fiber / Three.js
-
-Lottie Animations
-
-Lucide / Tabler Icons
-
-📌 Purpose of This Repository
-
-This repository exists only to:
-
-Track my personal development
-
-Showcase my work to recruiters
-
-Maintain version history for myself
-
-It is not intended for public reuse or collaboration.
-
-📜 License
-
-All Rights Reserved © 2026 Shitanshu Kumar Singh
-
-No license is granted to use, copy, modify, or distribute this software.
-Any use without explicit written permission is prohibited.
-
-📬 Contact
-
-If you wish to discuss collaboration or request permission:
-
-🌐 Portfolio: https://portfolio-psi-one-30.vercel.app/
-
-💻 GitHub: https://github.com/Silence91169
+Copyright © 2026 Shitanshu Kumar Singh. All rights reserved. No license is granted to copy, modify, redistribute, or deploy this repository without written permission.

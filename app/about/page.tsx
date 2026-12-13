@@ -2,6 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { FloatingNav } from "@/components/ui/FloatingNavbar";
 import { navItems } from "@/data";
 import Footer from "@/components/Footer";
@@ -33,10 +34,10 @@ const AboutPage = () => {
                 I am <span className="text-purple font-bold">Shitanshu Kumar Singh</span>, a B.Tech Computer Science student at <span className="font-semibold">Newton School of Technology</span>. My journey into the world of technology is driven by a passion for solving complex problems through elegant code.
               </p>
               <p>
-                Coming from a military background, discipline and dedication are core to my character. I aspire to combine my technical skills with my dream of serving the nation as an <span className="text-purple">Army Officer</span>.
+                My current work spans quantitative research, ML inference, web products, and networked systems. Across those domains, I care about reproducibility, defensive failure handling, and evidence that another engineer can verify.
               </p>
               <p>
-                Currently, I am focused on mastering Data Structures and Algorithms, with a goal of achieving a 2300 rating on Codeforces. I am also an aspiring GSoC contributor, eager to contribute to impactful open-source projects.
+                I also practice data structures and algorithms through competitive programming. My current LeetCode and Codeforces records are linked from the footer so the official platforms remain the source of truth.
               </p>
             </motion.div>
 
@@ -47,9 +48,11 @@ const AboutPage = () => {
               className="flex-1 flex justify-center"
             >
                 <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden border-2 border-purple/50 shadow-2xl shadow-purple/20">
-                  <img 
+                  <Image
                     src="/sk.webp" 
-                    alt="Profile"
+                    alt="Shitanshu Kumar Singh"
+                    fill
+                    sizes="(min-width: 768px) 20rem, 16rem"
                     className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
                   />
                 </div>
@@ -58,9 +61,9 @@ const AboutPage = () => {
 
           <div className="mt-24 grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { title: "Vision", desc: "To build technology that serves people and the nation.", icon: "🎯" },
-              { title: "Mission", desc: "Mastering competitive programming and system architecture.", icon: "🚀" },
-              { title: "Values", desc: "Discipline, Collaboration, and Continuous Learning.", icon: "💎" }
+              { title: "Vision", desc: "Build useful systems whose behavior and limits are easy to inspect.", icon: "🎯" },
+              { title: "Method", desc: "Understand, improve, test, audit, and document.", icon: "🚀" },
+              { title: "Values", desc: "Integrity, collaboration, and continuous learning.", icon: "💎" }
             ].map((item, index) => (
               <motion.div
                 key={index}

@@ -43,7 +43,7 @@ const Hero = () => {
       <div className="flex justify-center relative my-20 z-10">
         <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex flex-col items-center justify-center">
           <p className="uppercase tracking-widest text-xs text-center text-blue-100 max-w-90">
-            ⚡ Building the Future, One Pixel & Algorithm at a Time
+            Quantitative systems · ML integrity · software engineering
           </p>
 
           {/**
@@ -52,14 +52,14 @@ const Hero = () => {
            *  change md:text-6xl, add more responsive code
            */}
             <TextGenerateEffect
-              words="Building Impactful Tech with Data, Algorithms, and Design."
+              words="Building tested systems with honest evidence."
               className="text-center text-[40px] md:text-5xl lg:text-6xl"
             />
             <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
-              Hi! I&apos;m Shitanshu Kumar Singh, a 2nd year B.Tech CS student at Newton School of Technology specializing in Competitive Programming and Real-world Development.
+              I&apos;m Shitanshu Kumar Singh, a B.Tech Computer Science student building reproducible quant research, secure ML inference, and full-stack systems.
             </p>
 
-          <a href="https://www.linkedin.com/in/shitanshu-singh-%F0%9F%87%AE%F0%9F%87%B3-061272323/">
+          <a href="https://www.linkedin.com/in/shitanshu-singh-061272323/">
             <MagicButton
               title="Connect Me"
               icon={<FaLocationArrow />}
