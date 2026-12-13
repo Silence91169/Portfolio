@@ -1,0 +1,32 @@
+name: quality
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24.24.0"
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Verify content, lint, and production build
+        run: |
+          npm test
+          npm run lint
+          npm run build
+      - name: Audit production dependencies
+        run: npm audit --omit=dev --audit-level=high

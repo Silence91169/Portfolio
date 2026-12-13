@@ -19,12 +19,11 @@ const Footer = () => {
 
       <div className="flex flex-col items-center">
         <h1 className="heading lg:max-w-[45vw]">
-          Ready to take <span className="text-purple">your</span> digital
-          presence to the next level?
+          Let&apos;s build something <span className="text-purple">rigorous</span>
+          and useful.
         </h1>
         <p className="text-white-200 md:mt-10 my-5 text-center">
-          Reach out to me today and let&apos;s discuss how I can help you
-          achieve your goals.
+          I&apos;m preparing for 2027 Quant, ML, and software engineering internships.
         </p>
           <a
             href="mailto:shitanshu.singh2024@nst.rishihood.edu.in"
@@ -46,13 +45,13 @@ const Footer = () => {
               href={info.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 cursor-pointer flex justify-center items-center 
+              className="min-h-10 cursor-pointer flex justify-center items-center px-4 py-2
                  backdrop-filter backdrop-blur-lg saturate-180 bg-opacity-75 
                  bg-black-200 rounded-lg border border-black-300 
                  transition-transform transform hover:scale-110 
                  hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30"
             >
-              <Image src={info.img} alt="icons" width={20} height={20} />
+              <span className="text-sm text-white-100">{info.name}</span>
             </a>
           ))}
         </div>

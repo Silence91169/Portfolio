@@ -7,126 +7,123 @@ export const navItems = [
 ];
 
 export const gridItems = [
-    {
-      id: 1,
-      title:
-        "I prioritize collaboration and open communication to deliver impactful solutions.",
-      description: "",
-      className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
-      imgClassName: "w-full h-full object-top",
-      titleClassName: "justify-end",
-      img: "/b1.png",
-      spareImg: "",
-    },
+  {
+    id: 1,
+    title:
+      "I build evidence-first software: tested behavior, explicit assumptions, and reproducible results.",
+    description: "",
+  },
   {
     id: 2,
     title: "Newton School of Technology | B.Tech CS Student",
     description: "",
-    className: "lg:col-span-2 md:col-span-3 md:row-span-2",
-    imgClassName: "",
-    titleClassName: "justify-start",
-    img: "",
-    spareImg: "",
   },
   {
     id: 3,
-    title: "My Tech Stack",
-    description: "I constantly try to improve",
-    className: "lg:col-span-2 md:col-span-3 md:row-span-2",
-    imgClassName: "",
-    titleClassName: "justify-center",
-    img: "",
-    spareImg: "",
+    title: "Python, TypeScript, SQL, and modern web systems",
+    description: "FastAPI · React · PostgreSQL · scikit-learn · GitHub Actions",
   },
   {
     id: 4,
-    title: "Aspiring GSoC Contributor & Future Army Officer.",
+    title: "Targeting 2027 Quant, ML, and software engineering internships.",
     description: "",
-    className: "lg:col-span-2 md:col-span-3 md:row-span-1",
-    imgClassName: "",
-    titleClassName: "justify-start",
-    img: "/grid.svg",
-    spareImg: "/b4.svg",
   },
-
   {
     id: 5,
     title:
-      "Solving problems through systems thinking and code—coding is my creative outlet.",
-    description: "Competitive Programming & Dev",
-    className: "md:col-span-3 md:row-span-2",
-    imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
-    titleClassName: "justify-center md:justify-start lg:justify-center",
-    // img: "/b5.svg",
-    spareImg: "/grid.svg",
+      "Solving problems through systems thinking, defensive engineering, and measurable verification.",
+    description: "Quant research · ML integrity · full-stack systems",
   },
   {
     id: 6,
     title: "Always open to collaboration and new opportunities.",
     description: "",
-    className: "lg:col-span-2 md:col-span-3 md:row-span-1",
-    imgClassName: "",
-    titleClassName: "justify-center md:max-w-full max-w-60 text-center",
-    img: "",
-    spareImg: "",
   },
 ];
 
 export const projects = [
     {
       id: 1,
-      title: "F1 Race Prediction System",
-      des: "A data-driven project combining machine learning and racing analytics to predict Formula 1 race outcomes based on driver performance and track stats.",
-      img: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/a2c44e34-6e3d-4175-8bff-d2a1b6da563e/Screenshot-2026-01-12-at-02.20.43-resized-1768164648757.webp?width=8000&height=8000&resize=contain",
-      iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/fm.svg"],
-      link: "https://github.com/Silence91169",
+      title: "TradeLab",
+      scope: "Original · Quant/SWE",
+      des: "NSE strategy research and paper-trading platform with backtests, walk-forward validation, cost modeling, and broker integration.",
+      evidence: "1,284 backend and 96 browser tests pass; runtime dependency audits are clean.",
+      tags: ["FastAPI", "React", "Playwright"],
+      link: "https://github.com/Silence91169/TradeLab",
+      reviewLink: "https://github.com/Silence91169/TradeLab/pull/1",
     },
     {
       id: 2,
-      title: "Subscription Tracker",
-      des: "A personal finance utility that helps users monitor and manage their active subscriptions, renewal dates, and spending patterns.",
-      img: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/a2c44e34-6e3d-4175-8bff-d2a1b6da563e/Screenshot-2026-01-12-at-02.21.27-resized-1768164693661.webp?width=8000&height=8000&resize=contain",
-      iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/stream.svg", "/c.svg"],
-      link: "https://github.com/Silence91169",
+      title: "Order Book Imbalance Study",
+      scope: "Original · Quant research",
+      des: "Crypto market-microstructure pipeline for collecting order books and replaying imbalance signals against realistic costs.",
+      evidence: "61 tests and the dependency audit pass; deadline and required-task failures are regression-tested.",
+      tags: ["Python", "WebSocket", "Market microstructure"],
+      link: "https://github.com/Silence91169/order-book-imbalance-study",
+      reviewLink: "https://github.com/Silence91169/order-book-imbalance-study/pull/1",
     },
     {
       id: 3,
-      title: "Modern 3D Animated Website",
-      des: "A high-end, GSAP-powered presentation website with smooth scrolling, eye-catching animations, and modern UI design.",
-      img: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/a2c44e34-6e3d-4175-8bff-d2a1b6da563e/Screenshot-2026-01-12-at-02.22.24-resized-1768164751472.webp?width=8000&height=8000&resize=contain",
-      iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/gsap.svg"],
-      link: "https://github.com/Silence91169",
+      title: "Pneumonia Screening",
+      scope: "Group · ML research",
+      des: "Research prototype comparing HOG-SVM and transfer-learned CNN approaches for chest X-ray screening.",
+      evidence: "68 tests, Streamlit smoke coverage, checksum-verified loading, and a clean runtime audit.",
+      tags: ["scikit-learn", "PyTorch", "Streamlit"],
+      link: "https://github.com/Silence91169/pneumonia-screening-ml-dl",
+      reviewLink: "https://github.com/Silence91169/pneumonia-screening-ml-dl/pull/8",
     },
     {
       id: 4,
-      title: "Connect - Real-time Chat App",
-      des: "A feature-rich chat application with real-time messaging, friend management, and global chat rooms.",
-      img: "https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/project-uploads/a2c44e34-6e3d-4175-8bff-d2a1b6da563e/Screenshot-2026-01-12-at-02.31.19-resized-1768165285177.webp?width=8000&height=8000&resize=contain",
-      iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/three.svg", "/gsap.svg"],
-      link: "https://github.com/Silence91169",
+      title: "MediVault",
+      scope: "Group · Full stack",
+      des: "Role-based medical-record workflow built with React, Express, and PostgreSQL.",
+      evidence: "56 unit, API, and browser checks pass; production dependency audits are clean.",
+      tags: ["React", "Express", "PostgreSQL"],
+      link: "https://github.com/Silence91169/MediVault",
+      reviewLink: "https://github.com/Silence91169/MediVault/pull/11",
+    },
+    {
+      id: 5,
+      title: "Private Network Service",
+      scope: "Group · Systems",
+      des: "Four-machine lab using DNS, nginx TLS proxying, backend failover, and scoped PF rules.",
+      evidence: "Local and Linux CI suites pass; malformed Host values no longer terminate either backend.",
+      tags: ["nginx", "DNS/TLS", "Node.js"],
+      link: "https://github.com/Silence91169/CN_Private-Service_Project",
+      reviewLink: "https://github.com/Silence91169/CN_Private-Service_Project/pull/2",
+    },
+    {
+      id: 6,
+      title: "GeoVal",
+      scope: "Group · ML product",
+      des: "Streamlit property-estimation app with artifact checksums, schema validation, and safe optional explanations.",
+      evidence: "11 tests and runtime audit pass; historical model metrics remain explicitly qualified.",
+      tags: ["Python", "scikit-learn", "Model integrity"],
+      link: "https://github.com/Silence91169/GeoVal",
+      reviewLink: "https://github.com/Silence91169/GeoVal/pull/11",
     },
   ];
 
 export const highlights = [
   {
-    title: "Competitive Programming",
+    title: "Quality engineering",
     description:
-      "Codeforces 900+, LeetCode 1450. Intensely preparing for advanced DSA with a target of 2300 Codeforces rating.",
+      "Automated tests, pinned CI, dependency audits, and regression coverage across the selected portfolio.",
   },
   {
-    title: "Go for Gold IOI Camp",
+    title: "Quantitative systems",
     description:
-      "Key member of the organizing team, contributing to large-scale technical event coordination and project architecture.",
+      "Backtesting, walk-forward validation, market microstructure, realistic costs, and explicit no-look-ahead controls.",
   },
   {
-    title: "Frontend Development",
+    title: "ML integrity",
     description:
-      "Specializing in React, GSAP animations, and polished UI/UX designs to build impactful real-world tech projects.",
+      "Checksum-before-load controls, compatible runtimes, defensive inputs, and transparent metric provenance.",
   },
   {
-    title: "Global Perspective",
+    title: "Systems and product",
     description:
-      "Coming from a military family, I aspire to serve the nation and excel in global tech pathways like GSoC.",
+      "React and backend products alongside DNS, TLS, reverse proxying, failover, and network diagnostics.",
   },
 ];
 
@@ -166,52 +163,49 @@ export const companies = [
 export const workExperience = [
   {
     id: 1,
-    title: "🏆 Competitive Programming",
-    desc: "Active competitor with 900+ Codeforces and 1450 LeetCode ratings. Focused on advanced algorithms and data structures.",
+    title: "Verified test depth",
+    desc: "TradeLab alone passes 1,380 backend and browser tests; five additional selected projects have focused local and CI coverage.",
     className: "md:col-span-2",
-    thumbnail:
-      "https://media.geeksforgeeks.org/wp-content/cdn-uploads/Competitive-Programming-1.jpg",
   },
   {
     id: 2,
-    title: "💻 Frontend Development",
-    desc: "Building polished UI/UX designs and React-based apps. Expertise in GSAP-powered web animations and large-scale architectures.",
+    title: "Quant correctness",
+    desc: "Next-candle execution, adverse same-bar ordering, slippage, costs, replay, and null-market controls are exercised in tested code.",
     className: "md:col-span-2",
-    thumbnail:
-      "https://ugc.futurelearn.com/uploads/images/d5/6d/d56d20b4-1072-48c0-b832-deecf6641d49.jpg",
   },
   {
     id: 3,
-    title: "🚀 Project Architecture",
-    desc: "Developing impactful systems like F1 Race Prediction and financial tracking tools with a focus on data-driven insights.",
+    title: "Security and failure handling",
+    desc: "Model artifacts are verified before deserialization, uploads are bounded, malformed network inputs fail safely, and production audits are clean on the selected reviews.",
     className: "md:col-span-2",
-    thumbnail:
-      "https://ieltsmaterial-content.s3.ap-south-1.amazonaws.com/blogContent/blog/2UpYcWsZPwOG_1674104768.webp",
   },
   {
     id: 4,
-    title: "🎯 Future Vision",
-    desc: "Aspiring Army Officer and GSoC contributor. Committed to serving the nation while building cutting-edge tech solutions.",
+    title: "Honest evidence",
+    desc: "Historical ML metrics, restricted deployments, group attribution, and environment-dependent lab results are labeled rather than presented as reproduced facts.",
     className: "md:col-span-2",
-    thumbnail:
-      "https://rockytopsportsworld.com/wp-content/uploads/2019/07/sports-balls.jpg",
   },
 ];
 
 export const socialMedia = [
   {
     id: 1,
-    img: "/git.svg",
+    name: "GitHub",
     link: "https://github.com/Silence91169",
   },
   {
     id: 2,
-    img: "/twit.svg",
-    link: "https://twitter.com/",
+    name: "LinkedIn",
+    link: "https://www.linkedin.com/in/shitanshu-singh-061272323/",
   },
   {
     id: 3,
-    img: "/link.svg",
-    link: "https://www.linkedin.com/in/shitanshu-singh-%F0%9F%87%AE%F0%9F%87%B3-061272323/",
+    name: "LeetCode",
+    link: "https://leetcode.com/u/Silence1109/",
+  },
+  {
+    id: 4,
+    name: "Codeforces",
+    link: "https://codeforces.com/profile/Silence49",
   },
 ];

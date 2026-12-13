@@ -10,7 +10,7 @@ const HobbiesPage = () => {
   const hobbies = [
     {
       title: "Competitive Programming",
-      desc: "I love solving complex algorithmic challenges. Currently striving for a 2300 rating on Codeforces.",
+      desc: "I enjoy solving algorithmic problems and using contest practice to sharpen implementation speed and correctness.",
       icon: "💻",
       color: "from-blue-500 to-purple-500"
     },
@@ -81,7 +81,7 @@ const HobbiesPage = () => {
             className="mt-24 p-12 rounded-3xl bg-gradient-to-r from-purple/10 to-blue-500/10 border border-white/[0.1] text-center"
           >
             <h2 className="text-3xl font-bold text-white mb-6 italic">
-              "Balance is not something you find, it&apos;s something you create."
+              &ldquo;Balance is not something you find, it&apos;s something you create.&rdquo;
             </h2>
             <p className="text-gray-400 max-w-2xl mx-auto text-lg">
               Beyond the screen and the code, I believe in a holistic approach to life—where physical strength, mental sharpness, and creative passion coexist.
